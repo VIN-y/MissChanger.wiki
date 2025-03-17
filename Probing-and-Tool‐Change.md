@@ -6,7 +6,9 @@ It is done as such to have two mechanisms that are dedicated and optimised for t
 # Probe
 The probing weight is 260g, excluding the tool-head weight.
 
-The same MGN9H rail (and 2 N52 magnets) as that for Voron-Tap is fixed to the x/y axis and is used by all the tool-heads for nozzle probing purposes.
+The same MGN9H rail (and 2 N52 magnets) as that for Voron-Tap is fixed to the x/y axis and is used by all the tool-heads for nozzle probing purposes. The Voron-Tap optical sensor is duplicated to all tool-heads, and acts as the detection pin for tool-change.
+
+It is currently not possible to have multiples means of z-offset probing, with MissChanger. Some efforts have been made upstream in Tapchanger and Stealthchanger in this regard. However, the software is still not polished. Furthermore, the relevant hardware is still rather costly.
 
 # Tool-Change
 The mounting weight is 1700g, excluding the tool-head weight.
