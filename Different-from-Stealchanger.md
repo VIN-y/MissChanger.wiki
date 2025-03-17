@@ -1,4 +1,4 @@
-# Why did MissChanger (MC) decided to go with four 3mm pins instead the three 4mm pins,like the Stealthchanger (SC)?
+# Different tool mount design
 
 Although the motion are very similar, the pin systems server difference purposes on MC versus SC.
 
