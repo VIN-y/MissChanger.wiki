@@ -1,3 +1,5 @@
-This will sound very personal. That is because it applies to me, the creator, only.
+This will sound very personal. That is because it is only applies to me, the creator.
 
-MissChanger is an open-source project and a labour of love, without any stable / substantial form of funding. Thus, it is restricted to what I can afforded, in both finance and timing. Therefore, unless it is clearly stated one way or the other on the front page of the repository, the answer to the the question "Can [this] fits [that]?" is: **I don't know**. The .STEP files for the whole project are available for download, and you are welcome to modify them. However, I will not be helping the making of the mod.
+MissChanger is an open-source project and a labour of love, without any stable / substantial form of funding. Thus, it is restricted to what I can afforded, in both finance and timing. Therefore, unless it is clearly stated one way or the other on the front page of the repository, the answer to any question along the line of "Can [this] fits [that]?" is: **I don't know**. I don't have the hardware to verify it.
+
+The .STEP files for the whole project are available for download, and everyone is welcome to modify them. Feel free to reach out [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) and [VORONDesign](https://discord.gg/voron) discord for potential assistance. However, please be mindful that no-one is obligated to help with the making of the mod.
