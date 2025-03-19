@@ -1,0 +1,3 @@
+This will sound very personal. That is because it applies to me, the creator, only.
+
+MissChanger is an open-source project and a labour of love, without any stable / substantial form of funding. Thus, it is restricted to what I can afforded, in both finance and timing. Therefore, unless it is clearly stated one way or the other on the front page of the repository, the answer to the the question "Can [this] fits [that]?" is: **I don't know**. The .STEP files for the whole project are available for download, and you are welcome to modify them. However, I will not be helping the making of the mod.
