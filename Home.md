@@ -1,6 +1,6 @@
 Welcome the the MissChanger wiki.
 
-This wiki will contains the answers to often asked questions that does not fit in the manual or software setup guide.
+This wiki will contains the answers to often asked questions that don't fit in the manual or software setup guide.
 
 If you have any question, you can reach me:
 
