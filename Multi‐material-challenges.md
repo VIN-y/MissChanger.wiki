@@ -12,7 +12,7 @@ For multi-colour, there is nothing to consider, just print with the same tempera
 
 For multi-material. There need to be a compromise between the materials. Depending on the materials bed temp setting need to be somewhere between 60-80°C, for ABS/PETG/PLA/FLEX, which can not ideal for any material.
 
-### To mitigate the problems:
+**To mitigate the problems:**
 1. Ask yourself whether you actually need to combine materials that is this dissimilar in term of print environment parameters, like ABS-PLA. Most of the times, no, no you don't. You will have a far smoother experience if you can swap the ABS out for PETG, or ASA.
 2. Use a textured bed. The one that MissChanger is using (as of this writing) here is from LDO, and the texture is so rough that it acts like sand paper and destroyed every cloth that I had used to wipe it. I don't like that, but it works.
 3. Use a bed adherence assistance agent. Try a general solution like glue stick first, since it work decently well with everything, and you can always buy some speciality stuff if needed.
