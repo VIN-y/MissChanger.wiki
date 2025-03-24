@@ -10,7 +10,7 @@ The two specific parameter that are shared between all filaments in a print:
 
 For multi-colour, there is nothing to consider, just print with the same temperatures as you would do in a traditional single nozzle system.
 
-For multi-material. There need to be a compromise between the materials. Depending on the materials bed temp setting need to be somewhere between 60-80°C, for ABS/PETG/PLA/FLEX, which can not ideal for any material.
+For multi-material. There need to be a compromise between the materials. Depending on the materials bed temp setting need to be somewhere between 60-80°C, for ABS/PETG/PLA/FLEX, which is not ideal for any material.
 
 **To mitigate the problems:**
 1. Ask yourself whether you actually need to combine materials that is this dissimilar in term of print environment parameters, like ABS-PLA. Most of the times, no, no you don't. You will have a far smoother experience if you can swap the ABS out for PETG, or ASA.
