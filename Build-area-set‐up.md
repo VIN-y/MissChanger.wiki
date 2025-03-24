@@ -1,4 +1,4 @@
-<mark>This is **an important point** to keep in mind.</mark>
+## An important point
 
 It is important to know how your build area is set up, to avoid collisions and potential damages.
 
