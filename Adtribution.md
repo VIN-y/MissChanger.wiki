@@ -10,4 +10,4 @@
   
 - The G2E umbilical mount is a remix of that from [Iconic FAB](https://www.printables.com/model/936670-galileo-2-ldo-nitehawk-sb-usb-cable-strain-relief)
   
-- The [Nevermore StealthMax](https://github.com/nevermore3d/StealthMax)
+- The [Nevermore StealthMax](https://github.com/nevermore3d/StealthMax) is optional, and has been modified
