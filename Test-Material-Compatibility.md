@@ -1,14 +1,14 @@
-## Introduction
+## 1. Introduction
 
 This document aims to outline the lesson learned in trying to combine different materials in a print. It not an exhausted list of the characteristics of the materials, but a list of notes for what material can be combined and tips to get it done.
 
-## Additional sources
+## 2. Additional sources
 
 1. [Jantec - YouTube](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi) 
 
 2. [Made with Layers (Thomas Sanladerer) - YouTube](https://youtu.be/5VV2fbJ0apg?si=wMI8C-MYduEpZvwh) 
 
-## General Information
+## 3. General Information
 
 1. The shared resources for all tool-head are: chamber and bed. This limits:
    
@@ -103,7 +103,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 * Early testing has indicated that the mixture of PC and ABS in the wipe tower shell cause it to fail at ~10mm.
 
-## Material Specific
+## 4. Material Specific
 
 ### PLA
 
