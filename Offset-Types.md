@@ -1,4 +1,4 @@
-## There are 2 type of offsets
+# There are 2 type of offsets
 
 - **x_offset** / **y_offset** / **z_offset** - which are the default offsets that most people are used to, which will be referred to as probe offset moving forward. They are sort of like hard-coded values (they are not); in that, they are pretty hard to work with downstream, i.e. in the configs
 
