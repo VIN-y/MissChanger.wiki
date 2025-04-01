@@ -34,7 +34,7 @@ This document aims to outline the lesson learned in trying to combine different 
 | PET  |     |     |      | n/a | n/a | n/a | n/a |
 | PLA  | 2   |     | 1    |     | n/a | n/a | n/a |
 | TPU  | 6   | 7   | 4    |     | 5   | n/a | n/a |
-| PC   |     |     |      |     |     |     | n/a |
+| PC   | 9   |     |      |     |     |     | n/a |
 
 ### 1 - PLA and PETG
 
@@ -100,6 +100,8 @@ This document aims to outline the lesson learned in trying to combine different 
 ### 9 - PC and ABS
 
 * These materials have very similar print parameter, i.e. bed and chamber temperature.
+
+* Early testing has indicated that the mixture of PC and ABS in the wipe tower shell cause it to fail at ~10mm.
 
 ## Material Specific
 
