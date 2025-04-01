@@ -1,8 +1,8 @@
-## Overall
+# Overall
 
 The reasons multi-material is so much more difficult can be attributed to three general groups of parameters, which are the compromised print environment, the filament management in each tool-head, and general material properties.
 
-## Print Environment
+# Print Environment
 
 The two specific parameter that are shared between all filaments in a print:
 1. Bed temperature
@@ -19,7 +19,7 @@ For multi-material. There need to be a compromise between the materials. Dependi
 4. Avoid printing multiple material on the bed if possible. For example, only print PLA at the interface between the 0 gap support and the PETG overhang. Doing this will allows the avoidance of compromising the PETG print settings, as the bed temp does not need to accommodates any PLA.
 5. Active chamber temperature management. This is not the same as adding a chamber heater. It is actually the opposite, most of the times (even with ABS) the chamber will need to be cooled down. It need to stay between 30-40°C for the prints (ABS-PETG-PLA-FLEX) to be more likely to succeed.
 
-## Filament Management
+# Filament Management
 
 The three problems that you will need to look out for are: heat creep, oozing, and Filament-Air Retraction-induced Thrashing (FART).
 
@@ -34,7 +34,7 @@ FART. For materials that are very prone to stringing. The need retraction length
 * Retract as little as possible.
 * Set negative number for the "extra length on restart" option of the extruder.
 
-## Material Properties
+# Material Properties
 For this, you will to pay attention to: how the material is expected to behave in the compromised print environment, and how all the materials in the print interact with each other. These problems will reveal themselves via the wipe tower. 
 
 PETG and PLA do not stick to each other. So, the wipe may just slap midway through the print. Solution(s):
