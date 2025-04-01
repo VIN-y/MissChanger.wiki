@@ -2,6 +2,22 @@ Welcome the the MissChanger wiki.
 
 This wiki will contains the answers to often asked questions that don't fit in the manual or software setup guide.
 
+## Adtribution
+
+- This project was inspired by [Stealthchanger](https://github.com/Stealthchanger/Toolchanger) and [TapChanger](https://github.com/viesturz/tapchanger/)
+
+- The Center_Tap for the Tap&Change system is from [Voron-Tap](https://github.com/VoronDesign/Voron-Tap/)
+
+- The end-stops assembly is a remix of that from [MrTeliP](https://www.printables.com/model/325765-voron-24r2-pg7-cable-gland-and-endstop)
+  
+- The exhaust cover is a remix of that from [Fiction](https://github.com/VoronDesign/VoronUsers/tree/main/printer_mods/Fiction/Exhaust_cover)
+  
+- The Nudge calibration switch is from [zruncho3d](https://github.com/zruncho3d/nudge)
+  
+- The G2E umbilical mount is a remix of that from [Iconic FAB](https://www.printables.com/model/936670-galileo-2-ldo-nitehawk-sb-usb-cable-strain-relief)
+  
+- The [Nevermore StealthMax](https://github.com/nevermore3d/StealthMax) is optional, and has been modified
+
 ## Contact
 
 - `@vin` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
