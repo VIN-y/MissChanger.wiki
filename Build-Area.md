@@ -1,7 +1,10 @@
 # Lost print space
 
 The exact amount of lost of build volume will depend on the the parameters around your tool-head. More specifically, the tool-head board and umbilical tool-head mounting solution.
-Nevertheless, for the selected hardware listed in the [compatibility section](https://github.com/VIN-y/MissChanger?tab=readme-ov-file#compatibility), the machine will lost 120mm in Y where the tool is docked. And, the occupation in the Y will persist at all Z position, as the dock is attached to the gantry. There is no travel is in X, but is is worth noting that the dock is 82mm wide.
+
+Nevertheless, for the selected hardware listed in the [compatibility section](https://github.com/VIN-y/MissChanger?tab=readme-ov-file#compatibility), the machine will lost 120mm in Y where the tool is docked. And, the occupation in the Y will persist at all Z position, as the dock is attached to the gantry. 
+
+There is no travel is in X, but is is worth noting that the dock is 82mm wide.
 
 # Set-up in Firmware
 
