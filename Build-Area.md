@@ -1,10 +1,18 @@
 # Lost print space
 
-The exact amount of lost of build volume will depend on the the parameters around your tool-head. More specifically, the tool-head board and umbilical tool-head mounting solution.
+The exact amount of lost of build volume will depend on the the parameters around your tool-head. More specifically, the tool-head board and umbilical tool-head mounting solution and printer.
 
 Nevertheless, for the selected hardware listed in the [compatibility section](https://github.com/VIN-y/MissChanger?tab=readme-ov-file#compatibility), the machine will lost 120mm in Y where the tool is docked. And, the occupation in the Y will persist at all Z position, as the dock is attached to the gantry. 
 
 There is no travel lost in X, but is is worth noting that the dock is 82mm wide.
+
+# Top-hat?
+
+It depends.
+
+If you are on a 2.4 and don't need to print anything above 250mm height. Then, the answer is: no. Unless you really don't want to optimise the length of your umbilical.
+
+On the other hand. The umbilical rubbing on the top panel has been reported to cause probe accuracy issues on the Trident. Thus, a top-hat is considered to be a requirement for Trident.
 
 # Set-up in Firmware
 
