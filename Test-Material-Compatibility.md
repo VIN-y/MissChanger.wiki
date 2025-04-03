@@ -101,7 +101,9 @@ This document aims to outline the lesson learned in trying to combine different 
 
 * These materials have very similar print parameter, i.e. bed and chamber temperature.
 
-* Early testing has indicated that the mixture of PC and ABS in the wipe tower shell cause it to fail at ~10mm.
+* Early testing has indicated that the mixture of PC and ABS in the wipe tower shell cause it to fail at ~10mm. It is still unclear why this is the case. However, it easily overcame by setting the wipe tower shell material to ABS.
+
+* These two material stick very well to each other. In testing, the ABS-ABS layer adhesion failed before the PC-ABS layer fail. Nevertheless, this is a 1-out-of-1 sample size, so take it with a gain of salt.
 
 ## 4. Material Specific
 
