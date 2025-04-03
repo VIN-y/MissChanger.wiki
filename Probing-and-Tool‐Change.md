@@ -1,4 +1,4 @@
-# 2 different mechanisms
+# Different mechanisms
 Misschanger doesn't use tap itself as part of the tool-changing system, that's handled by separate pins and bushings.
 
 It is done as such to have two mechanisms that are dedicated and optimised for their specific function. This is in oppose to finding the magnetic attraction strength such that it is strong enough for reliable tool-change engagement while being low enough for accurate probing.
