@@ -26,7 +26,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 # Material Specific
 
-### PLA
+## PLA
 
 1. This is the easiest material to work with.
 
@@ -38,7 +38,7 @@ This document aims to outline the lesson learned in trying to combine different 
    
    * However, in a chamber at ~35°C it can still be printed in quick pulses, where the nozzle will heat up for a short print, then immediately turn off when docked.
 
-### PETG
+## PETG
 
 1. PETG has a very high tendency to string. this leads to:
    
@@ -64,7 +64,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 6. Maximum volumetric speed ~7 (mm^3/s).
 
-### ABS
+## ABS
 
 1. Warping is a major issue for combining ABS with materials like PLA/PETG. Crucially, this problem will often occur on the wipe tower, making ABS multi-material unreliable at high speed.
 
@@ -72,11 +72,11 @@ This document aims to outline the lesson learned in trying to combine different 
 
 3. Heat creep chamber temperature ~70°C or above.
 
-### ASA
+## ASA
 
 1. Heat creep chamber temperature ~70°C or above.
 
-### TPU
+## TPU
 
 1. TPU has a very high tendency to string during retraction. This is very important as there is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs.
 
@@ -97,7 +97,7 @@ This document aims to outline the lesson learned in trying to combine different 
 | TPU  | 6   | 7   | 4    |     | 5   | n/a | n/a |
 | PC   | 9   |     |      |     |     |     | n/a |
 
-### 1 - PLA and PETG
+## 1 - PLA and PETG
 
 * These two materials are the most accessible material for 3D printing, they can easily be found at very affordable prices around the world.
 - PLA and PETG does not chemically stick to each other. This enable:
@@ -113,7 +113,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 * The normal bed temp for PETG, ~85°C, is too hot for PLA; and that of PLA, ~55°C, is too low for PETG. The solution is to have specific material profiles for the PLA-PETG prints with the same the bed temp at ~75°C, which will allow both to work reasonably well.
 
-### 2 - PLA and ABS
+## 2 - PLA and ABS
 
 * As shown by [JanTec Engineering](https://www.youtube.com/@JanTecEngineering) in [this  YouTube video](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi), PLA and ABS adhere relatively well with each other. Even though it is still not as good as ABS-ABS, PLA can still be served as the bottom interface layer for ABS parts. This open the door for PETG support for ABS parts. Nevertheless:
   
@@ -125,40 +125,40 @@ This document aims to outline the lesson learned in trying to combine different 
 
 * The need for a chamber and carbon filter for ABS printing is a large technical challenge to over comes. This is because PLA cannot be print in a chamber of 40°C or above.
 
-### 3 - PETG and ABS
+## 3 - PETG and ABS
 
 * As shown by [JanTec Engineering](https://www.youtube.com/@JanTecEngineering) in [this YouTube video](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi), PETG and ABS does adhere with each other, but not as well as PLA-ABS. Coupling the PLA-ABS result above. PETG might be the best support material for ABS, assuming that the chamber temperature challenge can be overcame.
 * Confictingly [Made with Layers (Thomas Sanladerer) - YouTube](https://www.youtube.com/@MadeWithLayers) shown the opposite result between PLA-and-ABS versus PETG-and-ABS. This might comes down to the specific filament brands. 
 * For the PETG support material. Even though their bond is relatively weak, PETG-ABS bond is still noticeable. It will still be challenging to remove PETG support if it is printed on top of ABS. Thus, it is advised to the make the interface layer between PETG and ABS out of PLA.
 
-### 4 - TPU and PETG
+## 4 - TPU and PETG
 
 * Very few drawbacks has been observed.
 
 * The key problem is stringing of both materials.
 
-### 5 - TPU and PLA
+## 5 - TPU and PLA
 
 * Very few drawbacks has been observed.
 
-### 6 - TPU and ABS
+## 6 - TPU and ABS
 
 * This combination runs into the same problem as PLA and ABS, just at a higher temperature. TPU starts running into heat creep issue at ~40°C and above.
 * TPU is prone to stringing and blobbing. These strings and blobs have been seen sticking to the hot ABS nozzle and burn out, due to the much higher temperature. The amount of material burned is not dangerous, but the residual is extremely difficult to remove. Thus, it is advised to enable mid-print clean for the ABS nozzle if possible. For MissChanger, this is done with installing the cleaning dock.
 
-### 7 - TPU and ASA
+## 7 - TPU and ASA
 
 * Unlike ABS. ASA does not strictly required a hot chamber, and can be printed at 25°C to 35°C, matching that of TPU.
 
 * TPU is prone to stringing and blobbing. Much like ABS, but lesser so (because of the lower nozzle temp). It is advised to enable mid-print clean for the ASA nozzle if possible.
 
-### 8 - ABS and ASA
+## 8 - ABS and ASA
 
 * These two material are almost identical. They will adhere to each other almost as good adhere to themselves.
 
 * However. The different thermal expansion / shrinkage characteristic of the two materials may cause problems if not accounted for.
 
-### 9 - PC and ABS
+## 9 - PC and ABS
 
 * These materials have very similar print parameter, i.e. bed and chamber temperature.
 
