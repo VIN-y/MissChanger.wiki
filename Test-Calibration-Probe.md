@@ -1,14 +1,12 @@
-# Offset Precision Test
+# Revision and Update
 
-## 0. Revision and Update
-
-### 16.05.25 - New Probe, New Software
+## 16.05.25 - New Probe, New Software
 
 Through long term testing, it has been shown that the Nudge probe, made with standard ABS and stainless steel screws are too sensitive for the use of MissChanger. More specifically, the ABS part would deforms over time in the heated chamber. In addition, the long stroke needed for the absolute z_offset calibration will throw the pin out of position; and, it will fail to return to the triggered state.
 
 An alternative for MissChanger has been introduced, the Lubeballs probe. The STLs for Lubeballs is included from v1.2 onward. However, the Nudge probe remains to be the recommended probe for Trident builds, due to the lack of a mechanical probe mount on that platform.
 
-## 1. Background
+# Background
 
 Calibration is the one of the most importance step to be done once the printer is built. For a tool-changer is a daunting task, as not only there are more nozzle whose z-offset needs to be calibrated, there is also the need to calibrate the XYZ offsets between every tool-head, against the reference (T0).
 
@@ -16,22 +14,22 @@ For the purpose of MissChanger, the [Nudge](https://github.com/zruncho3d/nudge) 
 
 To control the hardware, MissChanger has utilised Viesturz's [tools_calibrate.py](https://github.com/viesturz/klipper-toolchanger/blob/main/klipper/extras/tools_calibrate.py) code, which is available as part of his [klipper-toolchanger](https://github.com/viesturz/klipper-toolchanger) extension.
 
-## 2. Equipment
+# Equipment
 
-### 2.1. Software Versions
+## Software Versions
 
 | Name                | Version     |
 | ------------------- | ----------- |
 | klipper             | v0.12.0-132 |
 | klipper-toolchanger | v0.0.0-69   |
 
-### 2.2 Relevance Hardware
+## Relevance Hardware
 
 - Revo Voron
 
 - MissChanger v1.0
 
-## 3. Scope
+# Scope
 
 This test aims to:
 
@@ -41,9 +39,9 @@ This test aims to:
 
 *Note: As I do not have access to other tool-changer systems. It cannot be guaranteed that resulted procedure can be used successfully with those system. However, it is my hope that the lesson learned here can still be useful for them.*
 
-## 4. System Description
+# System Description
 
-### 4.1. Machine parameters
+## Machine parameters
 
 The limits of the tested printer are:
 
@@ -65,7 +63,7 @@ params_fast_speed: 9000
 params_path_speed: 5000
 ```
 
-### 4.2. Software
+## Software
 
 There are 2 component to the software:
 
@@ -73,9 +71,9 @@ There are 2 component to the software:
 
 2. The user configurable `calibrate-offsets.cfg` file. This contains the macros that are used in the the experiment.
 
-## 5. Test
+# Test
 
-### 5.1. Procedure
+## Procedure
 
 **Before the test:**
 
@@ -95,7 +93,7 @@ There are 2 component to the software:
 
 *Note: The experiment was carried out several times to refine the procedure and verify the the accuracy.*
 
-### 5.2. Test case
+## Test case
 
 |        | Nozzle heating | Chamber heating | Tool Change (TC) |
 |:------:|:--------------:|:---------------:|:-----------:|
@@ -108,9 +106,9 @@ There are 2 component to the software:
 | **D1** | yes            | yes             |             |
 | **D2** | yes            | yes             | yes         |
 
-## 6. Results
+# Results
 
-### 6.1. Data
+## Data
 
 | Condition | Try 1  | Try 2  | Try 3  | Try 4  | Try 5  | Average | Standard Deviation |
 |:---------:|:------:|:------:|:------:|:------:|:------:|:-------:|:------------------:|
@@ -125,7 +123,7 @@ There are 2 component to the software:
 
 ![](https://github.com/VIN-y/MissChanger/blob/main/images/Probe_Precision/Nudge_Probe_Precision.png)
 
-### 6.2 Discussion
+## Discussion
 
 From data collected above, the following points can be made:
 
@@ -137,6 +135,6 @@ Nozzle heating introduces significant error to the calibration process. Comparin
 
 Tool change using MissChanger, resulted in small but consistence errors in the probe offset in any heated condition. However, the variation are sufficiently small (~ 0.01 mm at most, between the average of case B1 and B2). Thus, it is not expected to be significantly impact print quality. Nevertheless, the most accurate results for tool calibration is when no heater is on, see the different between case A1 and A2, suggesting that this is best condition for run the calibration of multiple tool-head. calibration in this condition does not take into consideration of thermal expansion. However, that can be dial into the `trigger_to_bottom_z` under `[tools_calibrate]` in `calibrate-offsets.cfg`.
 
-## 7. Conclusion
+# Conclusion
 
 From the result and discuss above, it can be concluded the best calibration condition for the equipment outlined in section 2 is that of a cold bed and nozzles.
