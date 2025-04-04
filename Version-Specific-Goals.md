@@ -16,4 +16,5 @@ The most expensive part of a v1 build will be the tool-heads themselves.
 ## v2 - A better experience
 
 The purpose of **v2** is to overcomes the inherent flaws of **v1** and enhance it's capabilities.
+
 It will also optimised the user experience in building and maintaining the system.
