@@ -125,7 +125,7 @@ There are 2 component to the software:
 
 *TC = Tool Change
 
-![](https://drive.proton.me/urls/3M7FVV4A0M#Ce3AjVDcIkyZ)
+![](https://e.pcloud.link/publink/show?code=XZ1CndZsFvw2O2UA8ffIKpLnwEm2mUN6Mnk)
 
 ### 6.2 Discussion
 
