@@ -8,7 +8,7 @@ Nevertheless, for those who are interested, here is the speed profile from refer
 
 # Input Shaper Results
 
-## For the X-axis
+### For the X-axis
 
 ![](https://github.com/VIN-y/MissChanger/blob/main/images/Input_Shaper/T0_shaper_calibrate_x.png)
 
@@ -16,7 +16,7 @@ Nevertheless, for those who are interested, here is the speed profile from refer
 
 ![](https://github.com/VIN-y/MissChanger/blob/main/images/Input_Shaper/T2_shaper_calibrate_x.png)
 
-## For the Y-axis
+### For the Y-axis
 
 ![](https://github.com/VIN-y/MissChanger/blob/main/images/Input_Shaper/T0_shaper_calibrate_y.png)
 
