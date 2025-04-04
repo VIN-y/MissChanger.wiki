@@ -125,7 +125,7 @@ There are 2 component to the software:
 
 *TC = Tool Change
 
-![](https://github.com/VIN-y/MissChanger/blob/test-machine/images/Nudge%20Probe%20Precision%20Test.png)
+![](https://drive.proton.me/urls/3M7FVV4A0M#Ce3AjVDcIkyZ)
 
 ### 6.2 Discussion
 
