@@ -97,7 +97,7 @@ There are 2 component to the software:
 
 ### 5.2. Test case
 
-|        | Nozzle heating | Chamber heating | Tool Change |
+|        | Nozzle heating | Chamber heating | Tool Change (TC) |
 |:------:|:--------------:|:---------------:|:-----------:|
 | **A1** |                |                 |             |
 | **A2** |                |                 | yes         |
@@ -123,9 +123,7 @@ There are 2 component to the software:
 | D1        | -0.920 | -0.913 | -0.913 | -0.920 | -0.918 | -0.9168 | 0.0036             |
 | D2        | -0.925 | -0.928 | -0.933 | -0.926 | -0.916 | -0.9256 | 0.0062             |
 
-*TC = Tool Change
-
-![](https://e.pcloud.link/publink/show?code=XZ1CndZsFvw2O2UA8ffIKpLnwEm2mUN6Mnk)
+![](https://github.com/VIN-y/MissChanger/blob/main/images/Probe_Precision/Nudge_Probe_Precision.png)
 
 ### 6.2 Discussion
 
