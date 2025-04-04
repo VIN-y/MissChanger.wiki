@@ -13,6 +13,6 @@ For the purpose of the MissChanger project MVP is used as a design requirement a
 
 The most expensive part of a v1 build will be the tool-heads themselves.
 
-## v2 - Tool-changer focused design
+## v2 - A better experience
 
-The purpose of **v2** is to overcomes the inherent flaws of **v1** noted above. However, this will be increase the price of the system, with more components added.
+The purpose of **v2** is to overcomes the inherent flaws of **v1** above and optimised the user experience in building and maintaining the system.
