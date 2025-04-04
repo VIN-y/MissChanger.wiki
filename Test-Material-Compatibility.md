@@ -1,14 +1,14 @@
-## 1. Introduction
+# Introduction
 
 This document aims to outline the lesson learned in trying to combine different materials in a print. It not an exhausted list of the characteristics of the materials, but a list of notes for what material can be combined and tips to get it done.
 
-## 2. Additional sources
+# Additional sources
 
 1. [Jantec - YouTube](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi) 
 
 2. [Made with Layers (Thomas Sanladerer) - YouTube](https://youtu.be/5VV2fbJ0apg?si=wMI8C-MYduEpZvwh) 
 
-## 3. General Information
+# Additional informations
 
 1. The shared resources for all tool-head are: chamber and bed. This limits:
    
@@ -24,7 +24,68 @@ This document aims to outline the lesson learned in trying to combine different 
 
 4. Multi-material with ABS-PLA/PETG is a very un-reliable.
 
-## Combination Matrix
+# Material Specific
+
+### PLA
+
+1. This is the easiest material to work with.
+
+2. It does not curl (warp) or form fine strings.
+
+3. The speed profile for PLA is difference than that of PETG and other material. The max flow rate is not as high.
+
+4. Heat creep chamber temperature ~35°C or above.
+   
+   * However, in a chamber at ~35°C it can still be printed in quick pulses, where the nozzle will heat up for a short print, then immediately turn off when docked.
+
+### PETG
+
+1. PETG has a very high tendency to string. this leads to:
+   
+   * Build up around the nozzle over time. this blob of material would often fails off and get locked into the parts. This material is not ideal for internal parts
+   
+   * The strings that came out during tool-change can get mechanically locked into the adjacent part.
+   
+   * **Mitigation 1**, dry filament. This is more important for a tool-changer than it is for single nozzle prints.
+   
+   * **Mitigation 2**, cleaning. The PETG tool-head will benefit from a nozzle scrub between tool-change.
+   
+   * **Mitigation 3**, wipe tower. PETG will benefit from additional wipe distance.
+   
+   * **Mitigation 4**, idle temp. Set an idle temp for this material and enable the "Ooze Prevention" function in the slicer to mitigate the ooze build-up problem.
+
+2. PETG oozing pressure is higher than other materials, partly due to how much moisture it can absorb. The nozzle plug will need to apply pressure to the nozzle to keep the material inside. This is unlike PLA and ABS, where no (or, very little) pressure is needed.
+
+3. PETG lightly sticks to Teflon oven-liner, degrading it over time.
+
+4. This material is much more hydroscopic than ABS and PLA. This even more of a problem for a tool-changer than it is for a single tool-head system, as the material required to start and stop flowing dozen/hundred of times through out the print. Thus, the same spool of PETG that works fine for single material printing may not work at all for multi-material printing.
+
+5. Heat creep chamber temperature ~40°C or above.
+
+6. Maximum volumetric speed ~7 (mm^3/s).
+
+### ABS
+
+1. Warping is a major issue for combining ABS with materials like PLA/PETG. Crucially, this problem will often occur on the wipe tower, making ABS multi-material unreliable at high speed.
+
+2. Optimum chamber temperature ~65°C.
+
+3. Heat creep chamber temperature ~70°C or above.
+
+### ASA
+
+1. Heat creep chamber temperature ~70°C or above.
+
+### TPU
+
+1. TPU has a very high tendency to string during retraction. This is very important as there is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs.
+
+2. Heat creep chamber temperature ~40°C or above.
+
+3. Maximum volumetric speed ~5 (mm^3/s). Due to stringing issues.
+
+
+# Combination Matrix
 
 |      | ABS | ASA | PETG | PET | PLA | TPU | PC  |
 | ---- | --- | --- | ---- | --- | --- | --- | --- |
@@ -104,63 +165,3 @@ This document aims to outline the lesson learned in trying to combine different 
 * Early testing has indicated that the mixture of PC and ABS in the wipe tower shell cause it to fail at ~10mm. It is still unclear why this is the case. However, it easily overcame by setting the wipe tower shell material to ABS.
 
 * These two material stick very well to each other. In testing, the ABS-ABS layer adhesion failed before the PC-ABS layer fail. Nevertheless, this is a 1-out-of-1 sample size, so take it with a gain of salt.
-
-## 4. Material Specific
-
-### PLA
-
-1. This is the easiest material to work with.
-
-2. It does not curl (warp) or form fine strings.
-
-3. The speed profile for PLA is difference than that of PETG and other material. The max flow rate is not as high.
-
-4. Heat creep chamber temperature ~35°C or above.
-   
-   * However, in a chamber at ~35°C it can still be printed in quick pulses, where the nozzle will heat up for a short print, then immediately turn off when docked.
-
-### PETG
-
-1. PETG has a very high tendency to string. this leads to:
-   
-   * Build up around the nozzle over time. this blob of material would often fails off and get locked into the parts. This material is not ideal for internal parts
-   
-   * The strings that came out during tool-change can get mechanically locked into the adjacent part.
-   
-   * **Mitigation 1**, dry filament. This is more important for a tool-changer than it is for single nozzle prints.
-   
-   * **Mitigation 2**, cleaning. The PETG tool-head will benefit from a nozzle scrub between tool-change.
-   
-   * **Mitigation 3**, wipe tower. PETG will benefit from additional wipe distance.
-   
-   * **Mitigation 4**, idle temp. Set an idle temp for this material and enable the "Ooze Prevention" function in the slicer to mitigate the ooze build-up problem.
-
-2. PETG oozing pressure is higher than other materials, partly due to how much moisture it can absorb. The nozzle plug will need to apply pressure to the nozzle to keep the material inside. This is unlike PLA and ABS, where no (or, very little) pressure is needed.
-
-3. PETG lightly sticks to Teflon oven-liner, degrading it over time.
-
-4. This material is much more hydroscopic than ABS and PLA. This even more of a problem for a tool-changer than it is for a single tool-head system, as the material required to start and stop flowing dozen/hundred of times through out the print. Thus, the same spool of PETG that works fine for single material printing may not work at all for multi-material printing.
-
-5. Heat creep chamber temperature ~40°C or above.
-
-6. Maximum volumetric speed ~7 (mm^3/s).
-
-### ABS
-
-1. Warping is a major issue for combining ABS with materials like PLA/PETG. Crucially, this problem will often occur on the wipe tower, making ABS multi-material unreliable at high speed.
-
-2. Optimum chamber temperature ~65°C.
-
-3. Heat creep chamber temperature ~70°C or above.
-
-### ASA
-
-1. Heat creep chamber temperature ~70°C or above.
-
-### TPU
-
-1. TPU has a very high tendency to string during retraction. This is very important as there is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs.
-
-2. Heat creep chamber temperature ~40°C or above.
-
-3. Maximum volumetric speed ~5 (mm^3/s). Due to stringing issues.
