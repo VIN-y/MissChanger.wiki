@@ -117,13 +117,23 @@ This document aims to outline the lesson learned in trying to combine different 
 
 * As shown by [JanTec Engineering](https://www.youtube.com/@JanTecEngineering) in [this  YouTube video](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi), PLA and ABS adhere relatively well with each other. Even though it is still not as good as ABS-ABS, PLA can still be served as the bottom interface layer for ABS parts. This open the door for PETG support for ABS parts. Nevertheless:
   
-  * As PLA-ABS bond is still not as good as ABS-ABS. It is still possible to peel off the PLA-ABS layer by hand.
+    * As PLA-ABS bond is still not as good as ABS-ABS. It is still possible to peel off the PLA-ABS layer by hand. This make PLA a reasonable interface material for ABS.
   
-  * The chamber temperature for PLA/PETG is very not ideal for ABS. This leads to warping of parts, and more importantly warping of the wipe tower. Thus, multi-material with ABS-PLA/PETG is not reliable at high speed.
+    * The chamber temperature for PLA/PETG is very not ideal for ABS. This leads to warping of parts, and more importantly warping of the wipe tower. Thus, multi-material with ABS-PLA/PETG is not reliable at high speed.
 
 * Confictingly [Made with Layers (Thomas Sanladerer) - YouTube](https://www.youtube.com/@MadeWithLayers) shown the opposite result between PLA-and-ABS versus PETG-and-ABS. This might comes down to the specific filament brands and print conditions.
 
-* The need for a chamber and carbon filter for ABS printing is a large technical challenge to over comes. This is because PLA cannot be print in a chamber of 40°C or above.
+* The need for a chamber and carbon filtered for ABS printing is a large technical challenge to over comes. This is because PLA cannot be print in a chamber of 40°C or above.
+
+    * The success of this combination partly depends on the amount of PLA in the print. As the long the PLA nozzle is on the closer it is to getting heat creep. Thus, it is advised to keep the nozzle off and only turn it on for and use it for the interface layer.
+
+    * As for the chamber temperature. It is very importance to keep it below 40°C for PLA.
+
+    * ABS warping is more lightly in a cold chamber. To mitigate it:
+
+        1. Slow-down the ABS part of the print. Set `max volumetic speed` in the slicer to ~5mm^3/s, i.e. FLEX speed, which can be faster / slower depending on the geometry of the print job.
+
+        2. Use large brim and bed-adhesion support agents (i.e. glue stick or something specialised for ABS).
 
 ## 3 - PETG and ABS
 
