@@ -78,11 +78,18 @@ This document aims to outline the lesson learned in trying to combine different 
 
 ## TPU
 
-1. TPU has a very high tendency to string during retraction. This is very important as there is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs.
+1. TPU has a very high tendency to string, especially when it is not "bone dry". It is highly lightly that active drying while printing is required.
 
-2. Heat creep chamber temperature ~40°C or above.
+2. There is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs. However, there is a limit to how much the wipe tower can handle before failing itself. Further counter measures includes:
+    * Increase "Reaction when tool is disable length" - Reduce oozing
+    * Have negative "Extra length on restart" - Reduce Filament-Air Retraction-induced Thrashing (FART)
 
-3. Maximum volumetric speed ~5 (mm^3/s). Due to stringing issues.
+3. The soft nature of FLEX also makes it unsuitable for the wipe tower. Thus, it is recommended to:
+    * Set "Wipe tower extruder" to a the extruder that has different material
+
+4. Heat creep chamber temperature ~40°C or above.
+
+5. Maximum volumetric speed ~5 (mm^3/s). Due to stringing issues.
 
 
 # Combination Matrix
