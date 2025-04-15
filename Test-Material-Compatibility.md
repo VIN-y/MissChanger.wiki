@@ -78,14 +78,14 @@ This document aims to outline the lesson learned in trying to combine different 
 
 ## TPU
 
-1. TPU has a very high tendency to string, especially when it is not "bone dry". It is highly lightly that active drying while printing is required.
+1. TPU has a very high tendency to string, especially when it is not "bone dry". It is highly lightly that active drying while printing is required. A wipe tower is needed to catch the strings and blobs. However, there is a limit to how much the wipe tower can handle before failing itself. Further counter measures for oozing includes:
+    * Increase "Reaction when tool is disable length" to roughly the length of the heated zone of the hot-end.
 
-2. There is a big/long retraction between tool changes. A wipe tower is needed to catch the strings and blobs. However, there is a limit to how much the wipe tower can handle before failing itself. Further counter measures includes:
-    * Increase "Reaction when tool is disable length" - Reduce oozing
-    * Have negative "Extra length on restart" - Reduce Filament-Air Retraction-induced Thrashing (FART)
+2. There is a big/long retraction between tool changes. This pulls in air through the nozzle, which is trap and cause a blow out effect. This problem is referred to as Filament-Air Retraction-induced Thrashing (FART), and it can happen to any material. To deal with it:
+    * Have negative "Extra length on restart" to roughly have of the "Reaction when tool is disable length". Reduce it if required
 
 3. The soft nature of FLEX also makes it unsuitable for the wipe tower. Thus, it is recommended to:
-    * Set "Wipe tower extruder" to a the extruder that has different material
+    * Set "Wipe tower extruder" to a the extruder that has different material, which will make the shell of the wipe tower with only that nozzle.
 
 4. Heat creep chamber temperature ~40°C or above.
 
