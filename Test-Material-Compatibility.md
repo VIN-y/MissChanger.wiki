@@ -89,7 +89,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 4. Heat creep chamber temperature ~40°C or above.
 
-5. Maximum volumetric speed ~5 (mm^3/s). If possible, reduce the wipe tower speed and acceleration, to make sure that the first line on the wipe tower actually stick.
+5. Maximum volumetric speed ~5 (mm^3/s), to deal with general FLEX stringing. And, if possible, specifically reduce the wipe tower speed and acceleration, to make sure that the first line on the wipe tower actually stick.
 
 
 # Combination Matrix
