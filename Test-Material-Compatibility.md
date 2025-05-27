@@ -6,7 +6,9 @@ This document aims to outline the lesson learned in trying to combine different 
 
 1. [Jantec - YouTube](https://youtu.be/KnvEhYCimKc?si=OjUVotaZ15H8OHvi) 
 
-2. [Made with Layers (Thomas Sanladerer) - YouTube](https://youtu.be/5VV2fbJ0apg?si=wMI8C-MYduEpZvwh) 
+2. [Made with Layers (Thomas Sanladerer) - YouTube](https://youtu.be/5VV2fbJ0apg?si=wMI8C-MYduEpZvwh)
+
+3. `@0101falcon` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
 
 # Additional informations
 
@@ -37,6 +39,40 @@ This document aims to outline the lesson learned in trying to combine different 
 4. Heat creep chamber temperature ~35°C or above.
    
    * However, in a chamber at ~35°C it can still be printed in quick pulses, where the nozzle will heat up for a short print, then immediately turn off when docked.
+
+### Silk PLA
+
+Silk PLA has been shown to be more challenging than normal PLA
+
+**Symtoms:** Under-extrusion / Visible missing layers / Extruder skipping - Especially in high frequency retraction areas.
+ 
+**Issue:** The symptoms are that of a periodically clogged nozzle.
+
+**Reason:** 
+
+1. Heat creep - More prominent on a tool-changer, due to no flow during tool idle. 
+
+2. Increased **filament expansion** in the hot zone and retracting back to cold zone causes a plug to form and clog the nozzle. - More prominent on a tool-changer, due to the increase number of large retraction.
+
+**Solutions:**
+
+1. Improve hot-end cold zone cooling (Better fan) and turn off heater during idle,
+
+2. Increase print temperature from 210°C to 220°C,
+
+3. Decrease retractions,
+
+4. During tool-change set "Retraction when switching material" to a **high value** such that filament gets retracted all the way to prevent heat creep, ~40mm,
+
+5. Decrease minimum layer time,
+
+6. **Increase print speeds** across the board to **at least 80mm/s**,
+
+7. Increase layer height,
+
+8. Print with the doors open (This will decrease ambient temperature and allow better cooling for cold zone),
+
+**TLDR:** More / faster extrusion will decrease the chance for a plug to form, thus increase extrusion everywhere!
 
 ## PETG
 
