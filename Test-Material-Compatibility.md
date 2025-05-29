@@ -52,7 +52,7 @@ Silk PLA has been shown to be more challenging than normal PLA
 
 1. Heat creep - More prominent on a tool-changer, due to no flow during tool idle. 
 
-2. Increased **filament expansion** in the hot zone and retracting back to cold zone causes a plug to form and clog the nozzle. - More prominent on a tool-changer, due to the increase number of large retraction.
+2. Filament swell - Increased **filament expansion** in the hot zone and retracting back to cold zone causes a plug to form and clog the nozzle. - More prominent on a tool-changer, due to the increase number of large retraction.
 
 **Solutions:**
 
