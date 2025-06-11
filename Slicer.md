@@ -4,7 +4,7 @@ This page aims to document the pros and cons of supported slicers and their requ
 
 The MissChanger project was built and tested with the use of Prusa Slicer. Thus, everything should work perfectly by default.
 
-## Pros
+### Pros
 
 1. Prusa Slicer offers the most coherent set of options to operate a tool-changer, due to the fact that it is developed to work with a specific piece of hardware (the Prusa XL)
 
@@ -12,7 +12,7 @@ The MissChanger project was built and tested with the use of Prusa Slicer. Thus,
 
 3. Official Linux support.
 
-## Cons
+### Cons
 
 1. Latest is always a good thing. There are software bugs
 
@@ -22,17 +22,17 @@ The MissChanger project was built and tested with the use of Prusa Slicer. Thus,
 
 The tool-changer settings from Prusa Slicer have been slowly integrated and expanded in Orca Slicer.
 
-## Pros
+### Pros
 
 1. Additional feature for general 3D printing.
 
-## Cons
+### Cons
 
 1. Lack the small details that are enjoyed on Prusa Slicer.
 
 2. Delay integration of tool-changer features (sometime for years, and counting).
 
-## Required setting deviation
+### Required setting deviation
 
 1. Under `[toolchanger]`, in misschanger_setting.cfg:
 ```
