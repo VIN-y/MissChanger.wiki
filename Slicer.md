@@ -22,7 +22,7 @@ The MissChanger project was built and tested with the use of Prusa Slicer. Thus,
 
     c. etc. 
 
-2. Missing quality-of-life features that are present in other slicers. This is unlikely to change, because this same software is used for Prusa's print-farm, thus features that are not strictly required are liabilities.
+2. Missing quality-of-life features that are present in other slicers. This is unlikely to change, because this same software is used for Prusa's print-farm, where features that are not strictly required (or rarely used) are liabilities.
 
 # Orca Slicer
 
