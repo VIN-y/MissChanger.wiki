@@ -22,6 +22,14 @@ Due to the restrictions around file types and size, only files related to the mo
   
 - The [Nevermore StealthMax](https://github.com/nevermore3d/StealthMax) is optional, and has been modified
 
+# Contributors
+
+- `@psychosis5150` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
+
+- `@pendorbound` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
+
+- `@Scott` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
+
 # Contact
 
 - `@vin` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
