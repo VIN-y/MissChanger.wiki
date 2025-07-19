@@ -13,4 +13,4 @@ It is currently not possible to have multiples means of z-offset probing, with M
 ## Tool-Change
 The mounting weight is 1700g, excluding the tool-head weight.
 
-Four pair pin & bushing, in combination with 2 pairs of N52-magnet, are dedicated to the tool-change function.
+Four pair pin & bushing, in combination with 2 pairs of N52 magnets, are dedicated to the tool-change function.
