@@ -10,11 +10,11 @@ This document aims to outline the lesson learned in trying to combine different 
 
 3. `@0101falcon` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
 
-# Additional informations
+# General informations
 
 1. The shared resources for all tool-head are: chamber and bed. This limits:
    
-   - The material combination. In which, low temp filament cannot be used in a hot chamber. The heated chamber that ABS like to have, 40°C and above, will cause PLA and PETG to soften and clog in the extruder or in cold side of the nozzle.
+   - The material combination. Low temp filament cannot be used in a hot chamber. The heated chamber that is good for ABS, 40-65°C, will cause PLA and PETG to soften and clog. Thus, multi-material between ABS and PLA/PETG/TPU/etc. is a very unreliable. Therefore, it is advisable to split the potential filament combination into 2 pools: chamber-required and no-chamber-required.
    
    - The bed temperature have to be a compromised value to fit the materials being combined.
    
@@ -22,9 +22,7 @@ This document aims to outline the lesson learned in trying to combine different 
 
 2. Due to the order of tool changes in Prusa Slicer, a "PAUSE" operation might happen before the expected layer. This is because the slicer aims to minimise the number of tool changes, it will print the next layer with the currently initialised tool-head first, before tool-change.
 
-3. There is no logic to what the bed temp should be for a multi-material print in the slicer. It just pick that of the first material being extruded.
-
-4. Multi-material with ABS-PLA/PETG is a very un-reliable.
+3. Abrasive materials. Although they don't came out of the same nozzle, abrasive materials (like CF and GF) can still damage the nozzle of other tool-head, as the nozzle gets into contact with the CF or GF printed object during printing. Nevertheless, the damage does not occur as quickly as if the filament goes through a brass nozzle directly, and can takes dozens of print hours before becoming noticeable.
 
 # Material Specific
 
@@ -127,6 +125,21 @@ Silk PLA has been shown to be more challenging than normal PLA
 
 5. Maximum volumetric speed ~5 (mm^3/s), to deal with general FLEX stringing. And, if possible, specifically reduce the wipe tower speed and acceleration, to make sure that the first line on the wipe tower actually stick.
 
+## PET-CF
+
+1. Easy to print.
+    * No chamber needed
+    * Low odour 
+
+2. Good mechanical properties.
+
+3. Expensive, at ~£47/spool.
+
+4. Expensive hardware requirements:
+    * Normally printed at 300°C, and up-to 320°C for better print speed.
+    * Needs drying after 2 days in the open, at 48% humidity.
+
+5. Require low speed, 6mm^3/s.
 
 # Combination Matrix
 
