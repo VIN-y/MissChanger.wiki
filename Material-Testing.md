@@ -129,7 +129,8 @@ Silk PLA has been shown to be more challenging than normal PLA
 
 1. Easy to print.
     * No chamber needed
-    * Low odour 
+    * Low odour
+    * Easy post-process
 
 2. Good mechanical properties.
 
