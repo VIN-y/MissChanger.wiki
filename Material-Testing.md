@@ -38,7 +38,7 @@ This document aims to outline the lesson learned in trying to combine different 
    
    * However, in a chamber at ~35°C it can still be printed in quick pulses, where the nozzle will heat up for a short print, then immediately turn off when docked.
 
-### Silk PLA
+## Silk PLA
 
 Silk PLA has been shown to be more challenging than normal PLA
 
