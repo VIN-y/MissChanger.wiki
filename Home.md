@@ -6,7 +6,7 @@ This wiki will contains the answers to often asked questions that don't fit in t
 
 Due to the restrictions around file types and size, only files related to the most recent version of MissChanger via GitHub. Nevertheless, you can still access the old CAD files and documentation via the [MissChanger Archive](https://drive.proton.me/urls/3CDH12JTMW#YhJ5K3t4AadW).
 
-# Adtribution
+# Attribution
 
 - This project was inspired by [Stealthchanger](https://github.com/Stealthchanger/Toolchanger) and [TapChanger](https://github.com/viesturz/tapchanger/)
 
