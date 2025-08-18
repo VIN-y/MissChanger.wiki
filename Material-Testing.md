@@ -1,3 +1,5 @@
+# This section is deprecated. Pls see the [GitLab Wiki](https://gitlab.com/VIN-y/misschanger_v2/-/wikis/6_Q&A/Multi-Material-Test#combination-matrix) the newer revisions.
+
 # Introduction
 
 This document aims to outline the lesson learned in trying to combine different materials in a print. It not an exhausted list of the characteristics of the materials, but a list of notes for what material can be combined and tips to get it done.
