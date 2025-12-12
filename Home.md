@@ -30,6 +30,8 @@ Due to the restrictions around file types and size, only files related to the mo
 
 - `@Scott` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
 
+- `@printicus` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
+
 # Contact
 
 - `@vin` in the [Voron Toolchangers](https://discord.gg/qrb6HXNYxs) discord
